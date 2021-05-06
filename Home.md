@@ -9,7 +9,7 @@ Requirements:
 * low-power
 * small (about 4.2")
 
-## Power
+### Power
 * battery AA
 * pill battery
 
